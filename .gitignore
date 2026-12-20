@@ -1,0 +1,9 @@
+.env
+*.pem
+*.zip
+node_modules/
+.serverless/
+.webpack/
+__pycache__/
+*.mp3
+.DS_Store
