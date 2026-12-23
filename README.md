@@ -1,5 +1,7 @@
 # HealthHub · Serviços de IA da AWS, Azure, Google Cloud e OpenAI numa aplicação de saúde
 
+**Artigo:** [HealthHub: quatro serviços de IA, três nuvens e a OpenAI numa aplicação de saúde serverless](https://medium.com/@xyko/healthhub-quatro-servi%C3%A7os-de-ia-tr%C3%AAs-nuvens-e-a-openai-numa-aplica%C3%A7%C3%A3o-de-sa%C3%BAde-serverless-7d61dbaaeb69)
+
 ![HealthHub: voz e tradução na AWS, transcrição na Azure, análise de imagem no Google Cloud e assistente com OpenAI](imagens/capa.png)
 
 *AI Cloud case study: one serverless healthcare application on AWS that gains one managed AI service per stage — speech and translation on AWS, transcription on Azure, medical image analysis on Google Cloud and a virtual assistant with OpenAI — plus twenty hands-on labs across the three clouds and the main LLM APIs.*
